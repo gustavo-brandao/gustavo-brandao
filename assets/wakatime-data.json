@@ -1,7 +1,23 @@
 {
-  "languages": [],
-  "total_seconds": 28.519,
-  "start": "2026-12-09",
-  "end": "2026-12-16",
-  "updated": "2026-12-16T19:31:50+00:00"
+  "languages": [
+    {
+      "name": "Markdown",
+      "seconds": 7243.626,
+      "percent": 47.22
+    },
+    {
+      "name": "PowerShell",
+      "seconds": 4713.169,
+      "percent": 30.72
+    },
+    {
+      "name": "Python",
+      "seconds": 598.493,
+      "percent": 3.9
+    }
+  ],
+  "total_seconds": 12583.807,
+  "start": "2026-12-10",
+  "end": "2026-12-17",
+  "updated": "2026-12-17T15:54:37+00:00"
 }
