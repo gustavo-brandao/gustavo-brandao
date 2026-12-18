@@ -2,22 +2,22 @@
   "languages": [
     {
       "name": "Markdown",
-      "seconds": 7243.626,
-      "percent": 47.22
+      "seconds": 8156.914,
+      "percent": 50.16
     },
     {
       "name": "PowerShell",
       "seconds": 4713.169,
-      "percent": 30.72
+      "percent": 28.99
     },
     {
       "name": "Python",
       "seconds": 598.493,
-      "percent": 3.9
+      "percent": 3.68
     }
   ],
-  "total_seconds": 12583.807,
-  "start": "2026-12-10",
-  "end": "2026-12-17",
-  "updated": "2026-12-17T15:54:37+00:00"
+  "total_seconds": 13497.095,
+  "start": "2026-12-11",
+  "end": "2026-12-18",
+  "updated": "2026-12-18T15:51:59+00:00"
 }
