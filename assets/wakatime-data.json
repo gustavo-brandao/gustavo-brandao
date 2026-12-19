@@ -3,21 +3,21 @@
     {
       "name": "Markdown",
       "seconds": 8156.914,
-      "percent": 50.16
+      "percent": 48.58
     },
     {
       "name": "PowerShell",
       "seconds": 4713.169,
-      "percent": 28.99
+      "percent": 28.07
     },
     {
       "name": "Python",
       "seconds": 598.493,
-      "percent": 3.68
+      "percent": 3.56
     }
   ],
   "total_seconds": 13497.095,
-  "start": "2026-12-11",
-  "end": "2026-12-18",
-  "updated": "2026-12-18T15:51:59+00:00"
+  "start": "2026-12-12",
+  "end": "2026-12-19",
+  "updated": "2026-12-19T15:04:47+00:00"
 }
