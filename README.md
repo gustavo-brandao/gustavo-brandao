@@ -99,13 +99,13 @@ React · Next.js · Python
 
 ```text
 Últimos 7 dias
-Atualizado em 2026-12-26 (UTC)
-Markdown           5 h 48 min   32.9%
-Python             3 h 11 min   18.1%
-PowerShell         1 h 50 min   10.4%
-JSON               1 h 46 min   10.1%
-Text                   34 min    3.3%
-Total registrado: 13 h 29 min
+Atualizado em 2026-12-27 (UTC)
+Markdown           4 h 03 min   27.2%
+Python             2 h 56 min   19.7%
+JSON               1 h 46 min   11.9%
+PowerShell         1 h 42 min   11.5%
+Text                   34 min    3.9%
+Total registrado: 11 h 21 min
 ```
 
 <!--END_SECTION:waka-->

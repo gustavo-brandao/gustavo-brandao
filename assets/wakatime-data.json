@@ -2,32 +2,32 @@
   "languages": [
     {
       "name": "Markdown",
-      "seconds": 20929.228,
-      "percent": 32.94
+      "seconds": 14628.509,
+      "percent": 27.23
     },
     {
       "name": "Python",
-      "seconds": 11491.777,
-      "percent": 18.09
-    },
-    {
-      "name": "PowerShell",
-      "seconds": 6634.653,
-      "percent": 10.44
+      "seconds": 10589.846,
+      "percent": 19.71
     },
     {
       "name": "JSON",
       "seconds": 6384.702,
-      "percent": 10.05
+      "percent": 11.88
+    },
+    {
+      "name": "PowerShell",
+      "seconds": 6172.724,
+      "percent": 11.49
     },
     {
       "name": "Text",
       "seconds": 2087.909,
-      "percent": 3.29
+      "percent": 3.89
     }
   ],
-  "total_seconds": 48592.845,
-  "start": "2026-12-19",
-  "end": "2026-12-26",
-  "updated": "2026-12-26T15:47:14+00:00"
+  "total_seconds": 40871.309,
+  "start": "2026-12-20",
+  "end": "2026-12-27",
+  "updated": "2026-12-27T16:23:58+00:00"
 }
